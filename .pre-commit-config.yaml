@@ -1,0 +1,7 @@
+repos:
+  - repo: https://github.com/kynan/nbstripout
+    rev: 0.8.1
+    hooks:
+      - id: nbstripout
+        # keep rendered plots so the demo reads well on GitHub; drop kernel/Colab metadata
+        args: ["--keep-output", "--extra-keys", "metadata.colab metadata.accelerator metadata.language_info.version metadata.language_info.codemirror_mode metadata.language_info.pygments_lexer metadata.language_info.nbconvert_exporter metadata.language_info.mimetype metadata.language_info.file_extension cell.metadata.colab cell.metadata.id cell.metadata.outputId cell.metadata.execution"]
